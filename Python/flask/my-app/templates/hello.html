@@ -1,0 +1,19 @@
+{%extends 'base.html'%}
+{%block title%}Página de Hello{%endblock%}
+{%block content%}
+
+   {% if data.name == none and data.age == none%}
+        <h1>Hola mundo!</h1>
+    {%elif data.age == none%}
+        <h1>Hola {{data.name}}</h1>
+    {%elif data.email == none%}
+        <h1>Hola {{data.name}} y tu edad es {{data.age}}</h1>
+    {%else%}
+        <ul>
+            <li>Nombre: {{data.name}}</li>
+            <li>Edad: {{data.age}}</li>
+            <li>Email: {{data.email}}</li>
+        </ul>
+    {%endif%}
+
+{%endblock%}
